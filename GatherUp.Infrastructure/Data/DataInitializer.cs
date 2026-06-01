@@ -24,11 +24,11 @@ namespace GatherUp.Infrastructure.Data
                 IRepository<Event> eventRepo)
             {
                 // 1. איתחול מנהל אירוע
-                var manager = new EventManager { Name = "שירה לוי", Email = "user9@example.com" };
+                var manager = new EventManager { Name = "אילה לוי", Email = "user2@example.com" };
                 managerRepo.Add(manager);
 
                 // 2. איתחול מארח/בעל אירוע
-                var host = new EventHost { Name = "משה כהן", Email = "user6@example.com" };
+                var host = new EventHost { Name = "שרה ברייש", Email = "user6@example.com" };
                 hostRepo.Add(host);
 
                 // 3. איתחול משתתפים (אחד שילם, אחד עוד לא השיב)
