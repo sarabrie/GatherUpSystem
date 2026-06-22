@@ -21,7 +21,7 @@
   <Participant Id="123">
     <Name>אילה</Name>
     <Email>user2@example.com</Email>
-    <IsAttending>false</IsAttending>
+    <IsAttending>true</IsAttending>
     <HasPaid>false</HasPaid>
     <AmountContributed>0</AmountContributed>
     <MailingPreferences />
