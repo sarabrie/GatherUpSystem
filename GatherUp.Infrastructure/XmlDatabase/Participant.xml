@@ -9,4 +9,22 @@
     <MailingPreferences />
     <NotificationSettings>EventChanges AdminMessages NewPolls</NotificationSettings>
   </Participant>
+  <Participant Id="2">
+    <Name>שרה ברייש</Name>
+    <Email>user8@example.com</Email>
+    <IsAttending>false</IsAttending>
+    <HasPaid>false</HasPaid>
+    <AmountContributed>0</AmountContributed>
+    <MailingPreferences />
+    <NotificationSettings>EventChanges AdminMessages NewPolls</NotificationSettings>
+  </Participant>
+  <Participant Id="123">
+    <Name>אילה</Name>
+    <Email>user2@example.com</Email>
+    <IsAttending>false</IsAttending>
+    <HasPaid>false</HasPaid>
+    <AmountContributed>0</AmountContributed>
+    <MailingPreferences />
+    <NotificationSettings>EventChanges AdminMessages NewPolls</NotificationSettings>
+  </Participant>
 </ArrayOfParticipant>
